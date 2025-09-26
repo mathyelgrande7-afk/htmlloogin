@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal RED</title>
+  <style>
+    /* Reset básico */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Arial', sans-serif;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #121212; /* fondo oscuro */
+      color: #ffffff;
+    }
+
+    .card {
+      background: #1e1e1e; /* gris oscuro */
+      padding: 35px 30px;
+      border-radius: 15px;
+      text-align: center;
+      max-width: 400px;
+      width: 90%;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .logo {
+      max-width: 130px;
+      margin-bottom: 25px;
+    }
+
+    h2 {
+      font-size: 1.6rem;
+      margin-bottom: 15px;
+      font-weight: 600;
+    }
+
+    p {
+      font-size: 0.95rem;
+      color: #cccccc;
+      margin-bottom: 25px;
+    }
+
+    form {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    form input {
+      width: 100%;
+      padding: 12px 15px;
+      border-radius: 8px;
+      border: 1px solid #333333;
+      background: #2a2a2a;
+      color: #ffffff;
+      font-size: 1rem;
+    }
+
+    form input::placeholder {
+      color: #aaaaaa;
+    }
+
+    form button {
+      padding: 12px 15px;
+      border-radius: 8px;
+      border: none;
+      background-color: #444444;
+      color: #ffffff;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.3s, transform 0.2s;
+    }
+
+    form button:hover {
+      background-color: #666666;
+      transform: translateY(-2px);
+    }
+
+    /* Responsive */
+    @media (max-width: 480px) {
+      .card { padding: 25px 20px; }
+      h2 { font-size: 1.4rem; }
+      p { font-size: 0.9rem; }
+      form input, form button { font-size: 0.95rem; padding: 10px; }
+      .logo { max-width: 100px; margin-bottom: 20px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <!-- Reemplaza el src con tu logo web -->
+    <img src="https://static.emol.cl/emol50/especiales/img/recursos/logos/futbol/singles_400x400/chile/colo-colo.png" alt="Logo" class="logo">
+    <h2>Bienvenido a la red</h2>
+    <p>Ingrese sus credenciales para conectarse.</p>
+    <form method="POST" action="/guest/connect">
+      <input type="text" name="username" placeholder="Usuario" required>
+      <input type="password" name="password" placeholder="Contraseña" required>
+      <button type="submit">Conectar</button>
+    </form>
+  </div>
+</body>
+</html>
